@@ -276,3 +276,153 @@ main{max-width:1500px;margin:auto}
 .hero-casino-decor .deco-dice{opacity:.18!important}
 @media(max-width:820px){.hero-robot-picture{height:350px!important;margin-bottom:-32px!important}}
 @media(max-width:480px){.hero-robot-picture{height:305px!important;margin-bottom:-30px!important}.hero-art:after{bottom:-10px}}
+
+
+/* DGSTATION PREMIUM UI V4 — December 2026. Non-destructive visual refresh.
+   All official logos, mascot, nine game artworks, modal and slider behaviour preserved. */
+@import url('https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;700;800;900;1000&display=swap');
+:root{--v4-ink:#f2f7ff;--v4-navy:#030b22;--v4-panel:#07183b;--v4-electric:#299bff;--v4-gold:#f6cb61}
+html{scroll-padding-top:95px}
+body{font-family:'Nunito Sans',ui-sans-serif,system-ui,sans-serif!important;background:radial-gradient(ellipse at 50% 2%,#102e68 0%,#071b42 28%,#030b22 75%)!important;color:var(--v4-ink)!important}
+body:before{opacity:.34!important}
+.topbar{height:82px!important;padding:0 clamp(16px,2.9vw,42px)!important;gap:clamp(12px,1.7vw,26px)!important;background:rgba(3,13,35,.96)!important;border-bottom:1px solid #b38b45!important;box-shadow:0 8px 30px #0006!important}
+.topbar .brand{flex:0 1 215px!important;min-width:135px!important}
+.dg-logo-header{width:clamp(148px,15vw,210px)!important;max-height:66px!important;filter:drop-shadow(0 3px 6px #0006)}
+.topbar nav{min-width:0!important;display:flex;justify-content:center;align-items:center;flex:1 1 auto;margin:0!important;gap:clamp(4px,1.1vw,18px)!important}
+.topbar nav a{font-family:inherit;font-size:clamp(10px,.85vw,13px)!important;letter-spacing:.025em!important;white-space:nowrap;padding:10px 7px;border-radius:9px;text-shadow:none!important;color:#d7e7ff!important}
+.topbar nav a:first-child{background:rgba(20,89,163,.42)!important;box-shadow:none!important;padding:10px 12px!important;color:#ffe4a1!important}
+.topbar nav a:hover,.topbar nav a:focus-visible{background:#164a85!important;color:#fff!important}
+.auth{flex-shrink:0;align-items:center}
+.topbar .auth .btn{white-space:nowrap;padding:10px 15px!important;font-size:12px!important}
+.btn{font-family:inherit;font-weight:900!important;border-radius:12px!important;transition:filter .18s ease,transform .18s ease,box-shadow .18s ease}
+.btn:hover{filter:brightness(1.12);transform:translateY(-2px)}
+.btn:focus-visible,.promo-arrow:focus-visible,.quick a:focus-visible{outline:2px solid #ffe28b;outline-offset:3px}
+.btn.gold{background:linear-gradient(155deg,#fff1ac 0%,#f9c84e 45%,#d9951c 100%)!important;color:#13213d!important;box-shadow:inset 0 1px #fff8,0 8px 20px #cb921733!important;border:1px solid #ffdf81!important}
+.btn.ghost{background:linear-gradient(155deg,#164d9a,#0a285f)!important;color:#eff7ff!important;border:1px solid #3287d8!important;box-shadow:inset 0 1px #ffffff17,0 5px 16px #0004!important}
+main{max-width:1480px!important;padding:0 18px}
+.hero{max-width:1400px!important;min-height:490px!important;grid-template-columns:minmax(0,45%) minmax(0,55%)!important;margin:24px auto 20px!important;padding:44px 52px!important;overflow:hidden!important}
+.hero:before{inset:0!important;border-radius:27px!important;border:1px solid #af8b51!important;background:radial-gradient(circle at 66% 49%,#164c9b 0%,#09285f 32%,transparent 60%),linear-gradient(115deg,#071330,#092657 64%,#06142e)!important;box-shadow:inset 0 0 45px #1481db24,0 15px 40px #0007!important}
+.hero-copy{align-self:center;max-width:590px}
+.hero .eyebrow{font-size:11px!important;letter-spacing:.16em!important;color:#ffdc83!important}
+.hero h1{font-family:inherit;font-size:clamp(40px,4.55vw,68px)!important;line-height:1.07!important;font-weight:1000!important;font-style:normal!important;letter-spacing:-.045em!important;text-shadow:none!important;margin:17px 0 20px!important}
+.hero h1 em{color:#ffda74!important;text-shadow:none!important}
+.hero p{max-width:480px!important;font-size:16px!important;line-height:1.65!important;color:#bdcee7!important}
+.hero-actions{flex-wrap:wrap}
+.hero-actions .btn{border-radius:12px!important;padding:14px 20px!important;box-shadow:none!important}
+.hero-actions .btn.gold{box-shadow:0 8px 20px #c58b1a2e!important}
+.hero-art{min-width:0!important;min-height:395px!important;align-items:end!important;overflow:visible!important}
+.hero-art .orb{left:11%!important;top:5%!important;width:min(66%,390px)!important;height:auto!important;aspect-ratio:1!important;background:radial-gradient(circle,#268cda66 0%,#144f9b44 45%,transparent 73%)!important;box-shadow:0 0 62px #0a80ff33!important}
+.hero-casino-decor{display:none!important}
+.hero-robot-picture{height:435px!important;width:min(73%,420px)!important;align-self:end!important;margin-bottom:-45px!important;overflow:hidden!important;z-index:2!important}
+.hero-robot-picture .hero-robot{height:100%!important;width:100%!important;object-fit:contain!important;object-position:center bottom!important;transform:translateY(10px)!important;filter:drop-shadow(0 6px 17px #008cff70)!important}
+.hero-art .glass-card{z-index:4!important;right:0!important;top:21%!important;width:185px!important;min-height:235px!important;padding:19px 16px!important;border:1px solid #f4ca70!important;border-radius:17px!important;background:linear-gradient(160deg,#102653f2,#071630f7)!important;box-shadow:0 14px 35px #0008,0 0 20px #2789fe35!important}
+.hero-art .glass-card span{font-size:12px!important;white-space:nowrap}
+.hero-art .glass-card strong{font-family:inherit;font-size:46px!important;margin:10px 0!important;color:#ffdc84!important;text-shadow:none!important}
+.hero-art .glass-card small{font-size:13px!important;color:#dbeaff!important;border-color:#245388!important}
+.hero-art:after{bottom:0!important;left:15%!important;width:54%!important;height:16px!important;opacity:.55}
+.section{max-width:1400px!important;padding:38px 10px!important}
+.section-head{margin-bottom:20px}
+.section-head span{font-size:11px!important;color:#90cbff!important;letter-spacing:.15em!important}
+.section-head h2,#history .section-head h2{font-family:inherit;font-size:clamp(25px,2.3vw,34px)!important;font-weight:1000!important;font-style:normal!important;color:#f1f7ff!important;text-shadow:none!important;margin:6px 0!important}
+#promosi.section{max-width:1400px!important;display:grid!important;grid-template-columns:minmax(165px,190px) minmax(0,1fr)!important;gap:12px!important;min-height:auto!important;padding:24px!important;margin:22px auto 8px!important;background:linear-gradient(120deg,#07193c,#0b2858 58%,#071733)!important;border:1px solid #2d6eae!important;border-radius:24px!important;box-shadow:inset 0 1px #ffffff16,0 16px 35px #0005!important}
+#promosi .section-head h2{font-style:normal!important;font-size:clamp(28px,2.6vw,37px)!important;line-height:1.13!important;color:#fff!important;text-shadow:none!important}
+#promosi .section-head span{font-size:11px!important;letter-spacing:.08em!important}
+#promosi .promo-carousel-wrap{grid-template-columns:30px minmax(0,1fr) 30px!important;gap:9px!important}
+#promosi .promo-grid{gap:12px!important;padding:7px 4px 10px!important}
+#promosi .promo-card{flex:0 0 calc((100% - 24px)/3)!important;min-height:178px!important;gap:9px!important;flex-direction:row!important;text-align:left!important;align-items:center!important;justify-content:flex-start!important;padding:18px 14px!important;border:1px solid #b89454!important;border-radius:17px!important;background:linear-gradient(155deg,#112e64,#081735 78%)!important;box-shadow:inset 0 1px #fff2,0 8px 20px #0005!important}
+#promosi .promo-card .card-symbol{font-size:42px!important;flex:0 0 42px!important;text-align:center}
+#promosi .promo-card .card-copy{min-width:0!important}
+#promosi .promo-card b{font-size:10px!important;font-weight:1000!important;letter-spacing:.035em!important;line-height:1.2!important;padding:6px 9px!important;text-shadow:none!important;background:linear-gradient(135deg,#ffe29a,#dba745)!important;color:#13233d!important}
+#promosi .promo-card h3{font-family:inherit;font-size:clamp(22px,2vw,31px)!important;margin:10px 0!important;color:#ffe08e!important;text-shadow:none!important;letter-spacing:-.03em!important}
+#promosi .promo-card .btn{padding:8px 10px!important;font-size:10px!important;box-shadow:none!important}
+#promosi .promo-arrow{width:30px!important;height:38px!important;border-radius:10px!important;box-shadow:none!important;font-size:26px!important}
+#promosi .promo-slider-footer{grid-column:2!important;font-size:11px!important}
+#games.section{padding-top:48px!important}
+.games{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:clamp(12px,1.6vw,23px)!important;min-width:0!important}
+.games .game-art-card{width:100%!important;min-width:0!important;height:auto!important;aspect-ratio:1.52!important;padding:0!important;overflow:hidden!important;border-radius:20px!important;clip-path:none!important;box-shadow:0 10px 25px #0007!important;border:1px solid #3373ad!important;background:#071a3a!important}
+.games .game-art-card img{display:block!important;width:100%!important;height:100%!important;object-fit:fill!important;border-radius:19px!important;clip-path:none!important}
+.games .game-art-card:hover{transform:translateY(-5px)!important;box-shadow:0 15px 30px #0009,0 0 16px #1f8cff55!important}
+.member-strip{max-width:1400px!important;min-width:0!important;margin:20px auto!important;padding:23px 26px!important;border:1px solid #ae874b!important;border-radius:20px!important;background:linear-gradient(120deg,#09204a,#06142f)!important;box-shadow:0 12px 28px #0006!important}
+.member-strip h2{font-family:inherit;font-size:clamp(19px,2vw,27px)!important;font-style:normal!important;color:#fff!important}
+.member-strip span{color:#f4ca72!important}
+.quick{gap:8px!important}
+.quick a{padding:11px 15px!important;font-size:13px!important;font-weight:900!important;border-radius:11px!important;border:1px solid #398aca!important;box-shadow:none!important;background:linear-gradient(155deg,#12519c,#082454)!important;color:#f4f8ff!important}
+.quick a.quick-chat{border:1px solid #ffe299!important;box-shadow:none!important;background:linear-gradient(135deg,#ffe59b,#e9ad39)!important;color:#13233f!important}
+.split{max-width:1400px!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:18px!important;padding:10px 0 20px!important}
+.split>.service-card{min-width:0!important;min-height:230px!important;border:1px solid #b08b50!important;border-radius:21px!important;background:linear-gradient(125deg,#071934,#10386c)!important;box-shadow:0 13px 28px #0006!important}
+.service-card h2{font-style:normal!important;text-shadow:none!important}
+#history{max-width:1400px!important;padding:18px 0 40px!important}
+#history .panel{border:1px solid #2d6eae!important;border-radius:19px!important;background:linear-gradient(120deg,#071831,#10305b)!important;box-shadow:0 10px 24px #0005!important}
+#history p{color:#ccdff4!important}
+.chat{gap:18px;flex-wrap:wrap}
+footer{background:linear-gradient(135deg,#040f28,#0a2551)!important;border-top:1px solid #ac8646!important}
+@media(max-width:1200px){
+ .topbar{gap:12px!important}.topbar nav{gap:2px!important}.topbar nav a{font-size:10px!important;padding:9px 5px}
+ .topbar .auth .btn{padding:9px 10px!important}
+ .hero{padding:35px 30px!important}.hero-art .glass-card{width:155px!important}
+ #promosi.section{grid-template-columns:1fr!important}#promosi .section-head{padding:0 5px!important}
+ #promosi .promo-card{flex-basis:calc((100% - 12px)/2)!important}
+ #promosi .promo-slider-footer{grid-column:1!important}
+}
+@media(max-width:960px){
+ .topbar{height:72px!important;gap:10px!important}
+ .topbar .brand{flex:0 0 auto!important}
+ .topbar .menu-toggle{display:block!important;order:3!important;margin-left:0!important;border:1px solid #3276b0!important;border-radius:9px!important;background:#0b2b5b!important;padding:7px 12px!important;cursor:pointer!important}
+ .topbar nav{display:none!important;position:absolute!important;top:72px!important;left:0!important;right:0!important;flex-direction:column!important;align-items:stretch!important;gap:3px!important;padding:14px 18px!important;background:#061631!important;border-bottom:1px solid #ae874b!important;box-shadow:0 15px 27px #0008!important}
+ .topbar nav.open{display:flex!important}
+ .topbar nav a,.topbar nav a:first-child{display:block!important;font-size:13px!important;padding:12px!important;background:transparent!important;box-shadow:none!important;color:#fff!important}
+ .topbar .auth{margin-left:auto!important}
+ .topbar .auth .ghost{display:none!important}
+ .dg-logo-header{width:clamp(135px,29vw,195px)!important}
+ .hero{grid-template-columns:1fr!important;min-height:auto!important;padding:35px 30px 0!important}
+ .hero-copy{max-width:640px}
+ .hero-art{min-height:345px!important;max-width:590px!important;width:100%!important;margin:10px auto 0!important}
+ .hero-robot-picture{height:345px!important;width:min(70%,360px)!important;margin-bottom:-25px!important}
+ .hero-art .glass-card{width:170px!important;top:16%!important;right:3%!important}
+ .hero-art .glass-card strong{font-size:41px!important}
+ .hero-art .orb{top:4%!important;width:300px!important}
+ .member-strip{display:block!important}
+ .quick{margin-top:18px!important}
+}
+@media(max-width:650px){
+ main{padding:0 12px!important}
+ .topbar{padding:0 12px!important}
+ .topbar .auth .btn{padding:10px 12px!important;font-size:11px!important}
+ .hero{margin:14px auto!important;padding:30px 19px 0!important;border-radius:20px!important}
+ .hero:before{border-radius:20px!important}
+ .hero h1{font-size:clamp(35px,9vw,52px)!important}
+ .hero .eyebrow{font-size:10px!important}
+ .hero p{font-size:14px!important}
+ .hero-actions{gap:8px!important}
+ .hero-actions .btn{padding:11px 14px!important;font-size:11px!important}
+ .hero-art{min-height:300px!important}
+ .hero-robot-picture{height:300px!important;width:72%!important;margin-bottom:-24px!important}
+ .hero-art .glass-card{width:127px!important;min-height:175px!important;top:20%!important;right:0!important;padding:11px 9px!important}
+ .hero-art .glass-card span{font-size:10px!important}
+ .hero-art .glass-card strong{font-size:30px!important}
+ .hero-art .glass-card small{font-size:10px!important;padding:6px 0!important}
+ .hero-art .orb{width:250px!important}
+ #promosi.section{margin:16px auto!important;padding:18px 12px!important;gap:12px!important;border-radius:18px!important}
+ #promosi .promo-carousel-wrap{grid-template-columns:25px minmax(0,1fr) 25px!important;gap:5px!important}
+ #promosi .promo-card{flex:0 0 90%!important;min-height:170px!important;padding:14px 10px!important;gap:12px!important}
+ #promosi .promo-card .card-symbol{font-size:39px!important;flex-basis:40px!important}
+ #promosi .promo-arrow{width:25px!important}
+ .games{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:10px!important}
+ .games .game-art-card{border-radius:14px!important}
+ .games .game-art-card img{border-radius:13px!important}
+ .section{padding:24px 0!important}
+ .member-strip{margin:16px auto!important;padding:20px 16px!important;border-radius:18px!important}
+ .quick a{font-size:12px!important;padding:10px 12px!important}
+ .split{grid-template-columns:1fr!important;gap:12px!important;padding:8px 0!important}
+ .split>.service-card{min-height:190px!important}
+ #history{padding:12px 0 30px!important}
+ .chat{margin:0!important}
+}
+@media(max-width:380px){
+ .dg-logo-header{width:124px!important}
+ .topbar .auth .btn{padding:9px!important;font-size:10px!important}
+ .hero-art .glass-card{width:115px!important}
+ .hero-robot-picture{width:70%!important}
+ .quick a{padding:9px 10px!important}
+}
+@media(prefers-reduced-motion:reduce){.btn,.games .game-art-card{transition:none!important}html{scroll-behavior:auto}}
